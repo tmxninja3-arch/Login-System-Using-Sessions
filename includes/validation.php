@@ -29,15 +29,6 @@ function validatePassword($password) {
     if (strlen($password) < 6) {
         return "Password must be at least 6 characters";
     }
-    if (!preg_match('/[A-Z]/', $password)) {
-        return "Password must have uppercase letter";
-    }
-    if (!preg_match('/[0-9]/', $password)) {
-        return "Password must have a number";
-    }
-    if (!preg_match('/[@$!%*?&]/', $password)) {
-        return "Password must have special character";
-    }
     return "";
 }
 ?>
