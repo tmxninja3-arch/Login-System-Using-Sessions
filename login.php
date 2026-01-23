@@ -18,16 +18,13 @@ unset($_SESSION['error']);
 // Theme colors
 if ($theme == 'dark') {
     $bg = '#1a1a2e';
-    $card = '#f7f2f2';
-    $text = '#ffffff';
+    $card = '#ffffff';
 } elseif ($theme == 'warm') {
     $bg = '#f7bd67';
     $card = '#ffffff';
-    $text = '#5d4037';
 } else {
-    $bg = '#f8f9fa';
+    $bg = '#a9cff5';
     $card = '#ffffff';
-    $text = '#212529';
 }
 ?>
 
@@ -54,12 +51,9 @@ if ($theme == 'dark') {
         <div class="row justify-content-center">
             <div class="col-md-5">
                 <div class="card p-4 shadow">
-                    <h3 class="text-center mb-4">🔐 Login</h3>
+                    <h3 class="text-center mb-4">Login</h3>
                     
-                    <!-- Theme Badge -->
-                    <p class="text-center">
-                        <span class="badge bg-secondary">Theme: <?php echo ucfirst($theme); ?></span>
-                    </p>
+                   
                     
                     <!-- Error Message -->
                     <?php if ($error): ?>
@@ -89,16 +83,17 @@ if ($theme == 'dark') {
                                    <?php echo $saved_username ? 'checked' : ''; ?>>
                             <label class="form-check-label">Remember Me</label>
                         </div>
-                        
-                        <button type="submit" class="btn btn-primary w-100">Login</button>
+                       
+                        <button type="submit" class=" btn btn-primary w-100">Login</button>
+                    
                     </form>
                     
                     <!-- Demo Users -->
                     <div class="mt-4 p-3 bg-light text-dark rounded">
                         <small>
-                            <b>User1:</b> ram / ram@gmail.com / Ram@123 (Dark)<br>
-                            <b>User2:</b> prakash / prakash@gmail.com / Prakash@123 (Warm)<br>
-                            <b>User3:</b> rahul / rahul@gmail.com / Rahul@123 (Light)
+                            <b>User1:</b> Ram / ram@gmail.com / Ram@123 (Dark)<br>
+                            <b>User2:</b> Prakash / prakash@gmail.com / Prakash@123 (Warm)<br>
+                            <b>User3:</b> Rahul / rahul@gmail.com / Rahul@123 (Light)
                         </small>
                     </div>
                 </div>

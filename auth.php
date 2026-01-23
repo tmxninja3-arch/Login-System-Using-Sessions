@@ -49,7 +49,7 @@ if ($logged_user) {
     $_SESSION['email'] = $logged_user['email'];
     $_SESSION['theme'] = $logged_user['theme'];
     
-    // Cookie expiry (60 seconds for testing)
+    // Cookie expiry 
     $expiry = time() + 60;
     
     // Set cookies
@@ -59,7 +59,7 @@ if ($logged_user) {
         setcookie("remember_username", "", time() - 3600, "/");
     }
     setcookie("user_theme", $logged_user['theme'], $expiry, "/");
-    
+  
     header("Location: dashboard.php");
     exit();
 } else {

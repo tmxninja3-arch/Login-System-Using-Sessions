@@ -49,7 +49,7 @@ if ($theme == 'dark') {
     <!-- Navbar -->
     <nav class="navbar navbar-dark bg-dark">
         <div class="container">
-            <span class="navbar-brand">🏠 Dashboard</span>
+            <span class="navbar-brand">🏠Dashboard</span>
             <a href="logout.php" class="btn btn-danger btn-sm">Logout</a>
         </div>
     </nav>
